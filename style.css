@@ -1,0 +1,50 @@
+*{box-sizing:border-box;margin:0;padding:0;font-family:Segoe UI,sans-serif}
+body{min-height:100vh;background:url("bg-game.jpg") no-repeat center center fixed;background-size:cover;display:flex;justify-content:center;align-items:center}
+/* screens */
+.screen{width:100%;max-width:820px;padding:18px 14px;backdrop-filter:blur(12px);background:rgba(0,0,0,.65);border-radius:18px;border:1px solid rgba(255,255,255,.2);text-align:center}
+.title{font-size:30px;font-weight:800;color:gold;margin:6px 0 16px;text-shadow:0 0 10px rgba(255,215,0,.8)}
+.subtitle{color:rgba(255,255,255,.85);margin:-6px 0 14px;font-size:14px}
+
+/* buttons */
+.btn{width:100%;padding:14px;margin:8px 0;font-size:18px;font-weight:800;border-radius:14px;cursor:pointer;border:none;transition:.18s}
+.btn:active{transform:scale(.99)}
+.btn-101{background:#0057ff;color:yellow}
+.btn-okey{background:yellow;color:#0057ff}
+.btn-mode{background:#111;color:gold;border:2px solid gold}
+.btn-back{background:crimson;color:white;margin-top:14px}
+
+/* start score grid */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media (max-width:380px){.grid{grid-template-columns:repeat(3,1fr)}}
+.score-btn{background:#0f0f0f;color:gold;border:2px solid rgba(255,215,0,.9);padding:12px 8px;border-radius:999px;font-weight:900}
+
+/* game layout */
+.game-wrap{display:flex;flex-direction:column;gap:12px}
+.table-wrap{padding:10px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.35)}
+.table{width:100%;border-collapse:collapse;font-size:13px;color:rgba(255,255,255,.9)}
+.table th,.table td{border-bottom:1px solid rgba(255,255,255,.12);padding:8px 6px;text-align:center}
+.table th{color:gold;font-weight:900}
+.table tr:last-child td{border-bottom:none}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:740px){.cards{grid-template-columns:repeat(4,1fr)}}
+.card{border-radius:16px;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.45);backdrop-filter:blur(10px);padding:10px;text-align:left;position:relative}
+.card .name{display:flex;justify-content:space-between;align-items:center;color:gold;font-weight:900;margin-bottom:6px}
+.badge{font-size:12px;color:rgba(255,255,255,.85)}
+.card.eliminated{opacity:.45}
+.card.active{box-shadow:0 0 0 2px rgba(255,215,0,.9), 0 0 18px rgba(255,215,0,.35)}
+.row-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.small-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.gbtn{padding:10px 8px;border-radius:12px;border:none;font-weight:900;cursor:pointer}
+.gbtn:disabled{opacity:.4;cursor:not-allowed}
+.g-green{background:#1f9d4e;color:white}
+.g-blue{background:#1d5cff;color:white}
+.g-orange{background:#ff8a00;color:black}
+.g-red{background:#e3173e;color:white}
+
+/* top controls */
+.topbar{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:-2px}
+.topbar .left,.topbar .right{display:flex;gap:10px;align-items:center}
+.pill{padding:10px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:rgba(0,0,0,.35);color:rgba(255,255,255,.9);font-weight:800;cursor:pointer}
+.pill.gold{color:gold;border-color:rgba(255,215,0,.45)}
